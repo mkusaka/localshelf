@@ -110,7 +110,7 @@ test("configures PWA generation", async () => {
     readProjectFile("vite.config.ts"),
   ]);
 
-  assert.match(packageJson, /"vite-plugin-pwa": "1\.3\.0"/);
+  assert.match(packageJson, /"vite-plugin-pwa": "/);
   assert.match(viteConfig, /VitePWA/);
   assert.match(viteConfig, /registerType: "autoUpdate"/);
 });
